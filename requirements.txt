@@ -1,0 +1,4 @@
+tensorflow==2.19.0
+pillow==12.2.0
+numpy
+flask
